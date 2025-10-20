@@ -1,0 +1,14 @@
+# Dependencies and build artifacts
+node_modules/
+dist/
+.build/
+.out/
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment files
+.env
+.env.*

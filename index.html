@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wan — Back-End Developer | DevOps Enthusiast</title>
+    <meta name="description" content="Portfolio of Wan, a back-end web developer: skills, projects, and contact." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">Wan</a>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact" class="btn">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Back-End Developer | DevOps Enthusiast</h1>
+            <p>Back-End Developer with one year of experience building and optimizing server-side applications. Passionate about efficient, scalable solutions that make a real impact.</p>
+            <div class="cta">
+              <a class="btn primary" href="#projects">View projects</a>
+              <a class="btn" href="#contact">Hire me</a>
+            </div>
+          </div>
+          <div class="hero-media" aria-hidden="true">
+            <div class="avatar">W</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2>About</h2>
+          <p>I'm a Back-End Developer with one year of experience in building and optimizing server-side applications. I enjoy creating efficient, scalable solutions that deliver real impact.</p>
+          <p>In my current role, I've developed and maintained REST APIs using Java Spring Boot, implemented secure authentication systems, and optimized database performance. I value clean, maintainable code and best practices. I also have hands-on DevOps experience with Docker and GitLab CI/CD.</p>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h2>Skills</h2>
+          <ul class="tags">
+            <li>Java</li>
+            <li>Spring Boot</li>
+            <li>PHP</li>
+            <li>Laravel</li>
+            <li>Docker</li>
+            <li>GitLab CI/CD</li>
+            <li>SQL</li>
+            <li>RESTful APIs</li>
+            <li>MySQL</li>
+            <li>Git</li>
+          </ul>
+          <h3>Soft Skills</h3>
+          <ul class="tags">
+            <li>Problem Solving</li>
+            <li>Team Collaboration</li>
+            <li>Communication</li>
+            <li>Time Management</li>
+            <li>Adaptability</li>
+          </ul>
+          <h3>Languages</h3>
+          <ul class="tags">
+            <li>Vietnamese (Native)</li>
+            <li>English (Professional)</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2>Projects</h2>
+          <div class="grid">
+            <article class="card">
+              <h3>Order Service API</h3>
+              <p>Scalable REST API for order processing with PostgreSQL and Redis caching. Achieved p95 latency under 80ms.</p>
+              <div class="meta">
+                <span>Node.js</span>
+                <span>PostgreSQL</span>
+                <span>Redis</span>
+              </div>
+              <a class="btn small" href="#">View source</a>
+            </article>
+            <article class="card">
+              <h3>Auth & Sessions</h3>
+              <p>JWT and session management service with refresh tokens, role-based access, and audit logging.</p>
+              <div class="meta">
+                <span>TypeScript</span>
+                <span>Fastify</span>
+                <span>Prisma</span>
+              </div>
+              <a class="btn small" href="#">View source</a>
+            </article>
+            <article class="card">
+              <h3>Background Jobs</h3>
+              <p>Reliable job queue for emails and invoices with retries, backoff, and metrics export.</p>
+              <div class="meta">
+                <span>BullMQ</span>
+                <span>Redis</span>
+                <span>Grafana</span>
+              </div>
+              <a class="btn small" href="#">View source</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2>Contact</h2>
+          <p>Open to freelance and full-time roles.</p>
+          <ul class="contact">
+            <li>Email: <a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li>GitHub: <a href="https://github.com/yourhandle" target="_blank" rel="noreferrer noopener">@yourhandle</a></li>
+            <li>LinkedIn: <a href="https://www.linkedin.com/in/yourhandle/" target="_blank" rel="noreferrer noopener">Profile</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> Wan. All rights reserved.</small>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
